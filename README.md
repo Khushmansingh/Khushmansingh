@@ -3,9 +3,6 @@
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
-- 💡 <em><em>🎓 B.Tech Computer Science & Engineering Student  
-💻 Aspiring Software Developer | Full-Stack Development Enthusiast
-
 I'm a computer science student passionate about building practical applications, exploring new technologies, and turning ideas into working products.
 
 I enjoy working across the development stack, experimenting with different tools, and continuously improving my problem-solving and development skills.
