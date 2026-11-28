@@ -3,7 +3,33 @@
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
-- 💡 <em><em>✏️ A sentence about you and what you do.</em></em>
+- 💡 <em><em>🎓 B.Tech Computer Science & Engineering Student  
+💻 Aspiring Software Developer | Full-Stack Development Enthusiast
+
+I'm a computer science student passionate about building practical applications, exploring new technologies, and turning ideas into working products.
+
+I enjoy working across the development stack, experimenting with different tools, and continuously improving my problem-solving and development skills.
+
+### 🚀 What I'm Working With
+- **Languages:** Java, JavaScript, Python, C
+- **Frontend:** React.js, Next.js, HTML, CSS, Tailwind CSS
+- **Backend:** Node.js, REST APIs
+- **Databases:** Supabase, MySQL, PostgreSQL
+- **Tools:** Git, GitHub, VS Code, Android Studio
+
+### 💡 Interests
+- Full-Stack Web Development
+- Software Engineering
+- Open Source Contributions
+- Backend Development & APIs
+- Building Real-World Projects
+
+### 🌱 Currently Learning
+Exploring better software architecture, strengthening my DSA fundamentals, and building scalable applications.
+
+### 🤝 Let's Connect
+Always open to collaborating on interesting projects, learning new things, and connecting with fellow developers.
+.</em></em>
 
 ## 📊 GitHub Stats & Trophies
 <p align="center">
